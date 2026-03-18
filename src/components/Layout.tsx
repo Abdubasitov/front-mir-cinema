@@ -1,6 +1,7 @@
 import { useState, useEffect, ReactNode } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { config } from '../data'
+import AdBanner from './AdBanner'
 
 // Theme toggle
 function useTheme() {
@@ -84,6 +85,9 @@ export default function Layout({ children }: LayoutProps) {
           <i className="bi bi-ticket-perforated-fill" /> Купить билет
         </Link>
       </div>
+
+      <AdBanner scrolled={scrolled} />
+      <span className="ad-banner-spacer" />
 
       {children}
 
